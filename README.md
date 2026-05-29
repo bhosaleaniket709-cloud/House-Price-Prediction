@@ -2,7 +2,6 @@
 📌 Project Overview
 
 This project predicts house prices using the California Housing Dataset and a Linear Regression Machine Learning model.
-
 The project demonstrates the complete Machine Learning workflow including:
 
 Data Loading
@@ -20,11 +19,8 @@ Seaborn
 Scikit-learn
 Joblib
 📊 Dataset
-
 California Housing Dataset from Scikit-learn.
-
 Features:
-
 MedInc (Median Income)
 HouseAge
 AveRooms
@@ -35,12 +31,10 @@ Latitude
 Longitude
 
 Target:
-
 House Price
 🤖 Machine Learning Model
 
 Linear Regression
-
 📈 Evaluation Metrics
 Metric	Value
 MAE	0.5332
